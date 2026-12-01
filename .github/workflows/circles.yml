@@ -1,0 +1,73 @@
+name: Circles
+
+# Circle cards on /leadership-institute-registration/ (data/circles.json + tools/circles.py).
+#  - push of data/requests/<name>.json: the Zapier workflow "ATHENA Circles: website" commits one per request
+#    (add / remove on UAT, publish on production); results go back to its callback URL
+#  - every hour: cards whose Circle has started are taken off the page (sales close at the start time)
+on:
+  push:
+    branches: [main]
+    paths: ["data/requests/**.json"]
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: circles
+  cancel-in-progress: false
+
+jobs:
+  circles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Apply requests or expire past Circles
+        shell: bash
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = "push" ]; then
+            mapfile -t files < <(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'data/requests/*.json')
+            [ ${#files[@]} -gt 0 ] && python tools/circles.py apply "${files[@]}" || echo "no new request"
+          else
+            python tools/circles.py render
+          fi
+      - name: Commit
+        shell: bash
+        run: |
+          git config user.name "ATHENA Circles Robot"
+          git config user.email "circles-robot@users.noreply.github.com"
+          git add data assets/circles leadership-institute-registration/index.html
+          if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
+          git commit -q -m "Circles: ${{ github.event_name == 'push' && 'apply request' || 'take started Circles off the page' }}"
+          git push -q origin HEAD
+      - name: Tell the robot
+        if: github.event_name == 'push'
+        shell: bash
+        run: |
+          python - <<'EOF'
+          import json, os, urllib.request
+          from pathlib import Path
+          p = Path("/tmp/circles-results.json")
+          if not p.exists():
+              raise SystemExit(0)
+          repo = os.environ["GITHUB_REPOSITORY"]
+          page = ("https://athena-international.github.io/website-uat/leadership-institute-registration/" if repo.endswith("website-uat")
+                  else "https://athenainternational.org/leadership-institute-registration/")
+          for r in json.loads(p.read_text()):
+              url = r.pop("callback_url", None)
+              if url:
+                  body = json.dumps({**r, "page": page}).encode()
+                  urllib.request.urlopen(urllib.request.Request(url, data=body, headers={"Content-Type": "application/json",
+                                         "User-Agent": "ATHENA-Circles-Robot/1.0"}), timeout=30)
+          EOF
