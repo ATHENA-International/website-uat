@@ -182,17 +182,21 @@ def apply(req: dict) -> dict:
                 x["status"] = "removed"
         save(circles)
         return {"status": "ok", "action": "remove", "id": req["id"]}
-    if action == "publish":  # production only: copy the approved state from UAT
+    if action == "publish":  # production only: copy ONE approved Circle (its card or its removal) from UAT
         uat = json.loads(urllib.request.urlopen(urllib.request.Request(UAT_RAW + "data/circles.json", headers=UA), timeout=60).read())
-        for c in uat:
+        wanted = [c for c in uat if c["id"] == req.get("id")] if req.get("id") else uat
+        if not wanted:
+            return {"status": "error", "action": "publish", "error": f"No Circle with id {req.get('id')} on the test page"}
+        for c in wanted:
             if c.get("status", "active") == "active" and c.get("photo", "").startswith("assets/circles/"):
                 for px in (144, 288):
                     rel = f'{c["photo"]}-{px}.webp'
                     dest = ROOT / rel
                     dest.parent.mkdir(parents=True, exist_ok=True)
                     dest.write_bytes(urllib.request.urlopen(urllib.request.Request(UAT_RAW + rel, headers=UA), timeout=60).read())
-        save(uat)
-        return {"status": "ok", "action": "publish", "circles": len(uat)}
+            circles = [x for x in circles if x["id"] != c["id"]] + [c]
+        save(circles)
+        return {"status": "ok", "action": "publish", "id": req.get("id") or "all", "circles": len(wanted)}
     return {"status": "error", "error": f"Unknown action {action!r}"}
 
 
