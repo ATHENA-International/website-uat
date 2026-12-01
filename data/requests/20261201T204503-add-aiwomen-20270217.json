@@ -1,0 +1,23 @@
+{
+  "action": "add",
+  "callback_url": "https://code-substrate-runner.zapier.com/api/v0/callbacks/AT7jrRxvpXjMzMix1CC0kA",
+  "circle": {
+    "id": "aiwomen-20270217",
+    "facilitator": "Jody Bishop-Pompili",
+    "photo_url": "https://drive.google.com/file/d/1uviF95rCy1_xwWcJLkYUU7O5EMqxvHrs/view",
+    "day_of_week": "Wednesdays",
+    "start_date": "2027-02-17",
+    "end_date": "2027-04-21",
+    "time_pt": "2:30 - 4:30 p.m. PT",
+    "sessions": "10",
+    "price": "$899",
+    "zeffy_url": "https://www.zeffy.com/en-US/ticketing/athena-leadership-circle-3",
+    "invitation": "I'm Jody, and after nearly 15 years leading talent, culture, and leadership development, I made a bold pivot into technology leadership. I know firsthand that a career doesn't have to be a straight line. Hosted directly by ATHENA International, this women's circle is for leaders at every stage who are ready to grow, whether you're navigating change or charting your next move. Together, we'll explore ATHENA's Eight Principles of Leadership, build confidence in your unique strengths, and connect with women who will champion your growth.",
+    "credentials": [
+      "Technology Leader, Global Fintech Company",
+      "15 Years in Talent & Culture Transformation",
+      "Global Women's Leadership Champion"
+    ],
+    "bio": "Jody Bishop-Pompili is a transformative executive who bridges people, culture, and technology. After nearly 15 years leading global talent, culture, and leadership development, she pivoted into technology leadership at one of the world's largest fintech companies, where she also champions Women's Leadership initiatives."
+  }
+}
