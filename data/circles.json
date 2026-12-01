@@ -101,5 +101,31 @@
       "Global Women's Leadership Champion"
     ],
     "photo": "assets/circles/aiwomen-20270217"
+  },
+  {
+    "id": "e2etest-20270217",
+    "start": "2027-02-17T14:30:00-08:00",
+    "status": "active",
+    "source": "robot",
+    "who": "Jody Bishop-Pompili",
+    "day": "Wednesdays",
+    "dates": "Feb 17 to Apr 21, 2027",
+    "times": "2:30 to 4:30 p.m. PT · 5:30 to 7:30 p.m. ET",
+    "sessions": 10,
+    "price": "$899",
+    "buy_url": "https://www.zeffy.com/en-US/ticketing/athena-leadership-circle-3",
+    "intro": "“Test quote: leadership grows when we grow together.”",
+    "body": [
+      "Test invitation, first paragraph. Join this Circle to explore the eight ATHENA Leadership Principles with a small group of women.",
+      "Test invitation, second paragraph."
+    ],
+    "call": "Test closing line.",
+    "about_title": "About Jody",
+    "about": "Test bio for the end-to-end check.",
+    "creds": [
+      "Test fact one",
+      "Test fact two"
+    ],
+    "photo": "assets/circles/e2etest-20270217"
   }
 ]
