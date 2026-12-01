@@ -185,7 +185,7 @@ def apply(req: dict) -> dict:
     if action == "publish":  # production only: copy the approved state from UAT
         uat = json.loads(urllib.request.urlopen(urllib.request.Request(UAT_RAW + "data/circles.json", headers=UA), timeout=60).read())
         for c in uat:
-            if c.get("photo", "").startswith("assets/circles/"):
+            if c.get("status", "active") == "active" and c.get("photo", "").startswith("assets/circles/"):
                 for px in (144, 288):
                     rel = f'{c["photo"]}-{px}.webp'
                     dest = ROOT / rel
