@@ -75,5 +75,30 @@
       "ATHENA International Board Member",
       "ATHENA Leadership Award Recipient"
     ]
+  },
+  {
+    "id": "robottest-20270303",
+    "start": "2027-03-03T17:00:00-08:00",
+    "status": "active",
+    "source": "robot",
+    "who": "Coleen Morris",
+    "day": "Wednesdays",
+    "dates": "Mar 3 to May 5, 2027",
+    "times": "5:00 to 7:00 p.m. PT · 8:00 to 10:00 p.m. ET",
+    "sessions": 10,
+    "price": "$899",
+    "buy_url": "https://www.zeffy.com/en-US/ticketing/athena-leadership-circle-2",
+    "intro": "“Lead with heart &amp; courage”",
+    "body": [
+      "Hello! I'm Coleen.",
+      "Join me &amp; grow."
+    ],
+    "call": "Let's go.",
+    "about_title": "About Coleen",
+    "about": "Coleen &lt;founder&gt; of things.",
+    "creds": [
+      "ATHENA Certified Facilitator since 2024"
+    ],
+    "photo": "assets/circles/robottest-20270303"
   }
 ]
