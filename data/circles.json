@@ -75,5 +75,31 @@
       "ATHENA International Board Member",
       "ATHENA Leadership Award Recipient"
     ]
+  },
+  {
+    "id": "aiwomen-20270217",
+    "start": "2027-02-17T14:30:00-08:00",
+    "status": "active",
+    "source": "robot",
+    "who": "Jody Bishop-Pompili",
+    "day": "Wednesdays",
+    "dates": "Feb 17 to Apr 21, 2027",
+    "times": "2:30 to 4:30 p.m. PT · 5:30 to 7:30 p.m. ET",
+    "sessions": 10,
+    "price": "$899",
+    "buy_url": "https://www.zeffy.com/en-US/ticketing/athena-leadership-circle-3",
+    "intro": "",
+    "body": [
+      "I'm Jody, and after nearly 15 years leading talent, culture, and leadership development, I made a bold pivot into technology leadership. I know firsthand that a career doesn't have to be a straight line. Hosted directly by ATHENA International, this women's circle is for leaders at every stage who are ready to grow, whether you're navigating change or charting your next move. Together, we'll explore ATHENA's Eight Principles of Leadership, build confidence in your unique strengths, and connect with women who will champion your growth."
+    ],
+    "call": "",
+    "about_title": "About Jody",
+    "about": "Jody Bishop-Pompili is a transformative executive who bridges people, culture, and technology. After nearly 15 years leading global talent, culture, and leadership development, she pivoted into technology leadership at one of the world's largest fintech companies, where she also champions Women's Leadership initiatives.",
+    "creds": [
+      "Technology Leader, Global Fintech Company",
+      "15 Years in Talent &amp; Culture Transformation",
+      "Global Women's Leadership Champion"
+    ],
+    "photo": "assets/circles/aiwomen-20270217"
   }
 ]
