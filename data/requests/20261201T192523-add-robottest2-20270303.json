@@ -1,0 +1,23 @@
+{
+  "action": "add",
+  "callback_url": "https://code-substrate-runner.zapier.com/api/v0/callbacks/AYgJIFTrg1PCRTk9fRQNXA",
+  "circle": {
+    "id": "robottest2-20270303",
+    "facilitator": "Coleen Morris",
+    "photo_url": "https://drive.google.com/file/d/1Oo0Mx1JYmlndM-9ibTouojqdTJL23nmT/view?usp=drivesdk",
+    "day_of_week": "Wednesdays",
+    "start_date": "2027-03-03",
+    "end_date": "2027-05-05",
+    "time_pt": "9:00 - 11:00 a.m. PT",
+    "sessions": "10",
+    "price": "$899",
+    "zeffy_url": "https://www.zeffy.com/en-US/ticketing/athena-leadership-circle-2",
+    "intro": "Test intro",
+    "invitation": "Test invitation.",
+    "closing": "",
+    "credentials": [
+      "Test credential"
+    ],
+    "bio": "Test bio."
+  }
+}
