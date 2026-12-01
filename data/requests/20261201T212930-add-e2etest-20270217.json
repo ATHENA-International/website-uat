@@ -1,0 +1,24 @@
+{
+  "action": "add",
+  "callback_url": "https://code-substrate-runner.zapier.com/api/v0/callbacks/AdT-5U5kvcubvN1XIqUHVA",
+  "circle": {
+    "id": "e2etest-20270217",
+    "facilitator": "Jody Bishop-Pompili",
+    "photo_url": "https://drive.google.com/file/d/1uviF95rCy1_xwWcJLkYUU7O5EMqxvHrs/view",
+    "day_of_week": "Wednesdays",
+    "start_date": "2027-02-17",
+    "end_date": "2027-04-21",
+    "time_pt": "2:30 - 4:30 p.m. PT",
+    "sessions": "10",
+    "price": "$899",
+    "zeffy_url": "https://www.zeffy.com/en-US/ticketing/athena-leadership-circle-3",
+    "intro": "Test quote: leadership grows when we grow together.",
+    "invitation": "Test invitation, first paragraph. Join this Circle to explore the eight ATHENA Leadership Principles with a small group of women.\n\nTest invitation, second paragraph.",
+    "closing": "Test closing line.",
+    "credentials": [
+      "Test fact one",
+      "Test fact two"
+    ],
+    "bio": "Test bio for the end-to-end check."
+  }
+}
