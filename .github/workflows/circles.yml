@@ -47,7 +47,8 @@ jobs:
         run: |
           git config user.name "ATHENA Circles Robot"
           git config user.email "circles-robot@users.noreply.github.com"
-          git add data assets/circles leadership-institute-registration/index.html
+          git add data leadership-institute-registration/index.html
+          if [ -d assets/circles ]; then git add assets/circles; fi
           if git diff --cached --quiet; then echo "nothing changed"; exit 0; fi
           git commit -q -m "Circles: ${{ github.event_name == 'push' && 'apply request' || 'take started Circles off the page' }}"
           git push -q origin HEAD
