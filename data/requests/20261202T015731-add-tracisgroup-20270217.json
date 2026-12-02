@@ -1,0 +1,21 @@
+{
+  "action": "add",
+  "callback_url": "https://code-substrate-runner.zapier.com/api/v0/callbacks/Ad4PNmFcP5ZzocGVDEaGzA",
+  "circle": {
+    "id": "tracisgroup-20270217",
+    "facilitator": "Isadora Maria",
+    "photo_url": "https://drive.google.com/file/d/12SQRui24tsNF8GiIZslRwEEwD0LFjl5i/view",
+    "day_of_week": "Wednesdays",
+    "start_date": "2027-02-17",
+    "end_date": "2027-04-21",
+    "time_pt": "2:30 - 4:30 p.m. PT",
+    "sessions": "10",
+    "price": "$899",
+    "zeffy_url": "https://www.zeffy.com/en-US/ticketing/athena-leadership-circle-tracis-group",
+    "credentials": [
+      "CEO",
+      "Coach",
+      "Leadership Expert"
+    ]
+  }
+}
