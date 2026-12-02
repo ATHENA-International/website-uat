@@ -112,13 +112,17 @@
     "sessions": 10,
     "price": "$899",
     "buy_url": "https://www.zeffy.com/en-US/ticketing/athena-leadership-circle-luasol-collective",
-    "intro": "",
-    "body": [],
-    "call": "",
+    "intro": "\"Leadership is the capacity to translate vision into reality.\" (Warren Bennis)",
+    "body": [
+      "Join us!!!"
+    ],
+    "call": "Don't miss it!",
     "about_title": "About Isadora",
-    "about": "Hands-on AI leader.",
+    "about": "Hands-on AI Leader.",
     "creds": [
-      "ATHENA Certified Facilitator since 2024"
+      "ATHENA Certified Facilitator since 2024",
+      "Microsoft Alum",
+      "Founder"
     ],
     "photo": "assets/circles/isadoratest-20270203"
   },
