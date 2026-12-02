@@ -151,5 +151,29 @@
       "Test fact two"
     ],
     "photo": "assets/circles/e2etest-20270217"
+  },
+  {
+    "id": "tracisgroup-20270217",
+    "start": "2027-02-17T14:30:00-08:00",
+    "status": "active",
+    "source": "robot",
+    "who": "Isadora Maria",
+    "day": "Wednesdays",
+    "dates": "Feb 17 to Apr 21, 2027",
+    "times": "2:30 to 4:30 p.m. PT · 5:30 to 7:30 p.m. ET",
+    "sessions": 10,
+    "price": "$899",
+    "buy_url": "https://www.zeffy.com/en-US/ticketing/athena-leadership-circle-tracis-group",
+    "intro": "",
+    "body": [],
+    "call": "",
+    "about_title": "",
+    "about": "",
+    "creds": [
+      "CEO",
+      "Coach",
+      "Leadership Expert"
+    ],
+    "photo": "assets/circles/tracisgroup-20270217"
   }
 ]
