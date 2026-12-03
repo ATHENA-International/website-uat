@@ -129,7 +129,7 @@
   {
     "id": "luasol-20270203",
     "start": "2027-02-03T17:30:00-08:00",
-    "status": "removed",
+    "status": "active",
     "source": "robot",
     "who": "Isadora Maria",
     "day": "Wednesdays",
@@ -138,11 +138,11 @@
     "sessions": 10,
     "price": "$899",
     "buy_url": "https://www.zeffy.com/en-US/ticketing/athena-leadership-circle-luasol-collective",
-    "intro": "",
+    "intro": "“I love leadership”",
     "body": [],
     "call": "",
     "about_title": "About Isadora",
-    "about": "A hands-on AI executive and facilitator",
+    "about": "A hands-on cool AI leader",
     "creds": [
       "ATHENA Certified Facilitator since 2024"
     ],
